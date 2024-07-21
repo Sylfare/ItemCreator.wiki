@@ -25,6 +25,7 @@ lore:
   - "😎"
 ```
   Save this, reload your server (don't use `/reload`) and give yourself a new item: It should now have a custom name and lore!
+
 ![Screenshot of Minecraft with a renamed item](https://github.com/user-attachments/assets/70b86763-b638-4dd7-acad-0f565eab1e60)
 
 Check every available attributes on the documentation. (WIP)
